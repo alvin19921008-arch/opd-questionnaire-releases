@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "release": {
-    "releaseId": "2b1f004b-0f8f-4c50-85fe-d593809c694a",
+    "releaseId": "027ac8cd-ca36-48c0-b814-0ba19bcb0c2c",
     "packageName": "hk.opd.questionnaire",
-    "versionName": "1.24",
-    "versionCode": 35,
-    "publishedAt": "2026-11-16T04:02:14.135Z",
-    "releaseNotes": "問卷選項再按一下可取消。修正手機和平板轉屏後「完成問卷」底欄移位。NPQ 第 9 題以黃色螢光筆標出不駕駛時請留空的提示。",
-    "apkUrl": "https://github.com/alvin19921008-arch/opd-questionnaire-releases/releases/download/stable-v1.24-code35/questionnaire-1.24.apk",
-    "byteSize": 6137416,
-    "sha256": "2b622eaede8ff6a93ba8c78a42be0e44ef469cbc5871998582f48ca9c60dbc37",
+    "versionName": "1.25",
+    "versionCode": 36,
+    "publishedAt": "2026-12-07T22:37:02.917Z",
+    "releaseNotes": "加入排隊易使用意見調查，病人、治療助理及物理治療師各 7 題。問卷可離線填寫及儲存，大字版以淺色介面顯示 1–5 分及 SVG 表情。\n職員可分開查看本平板已收集、待同步及網上總數。連線後手動同步，斷線重試會按匿名提交 ID 去重。支援授權 CSV 匯出。",
+    "apkUrl": "https://github.com/alvin19921008-arch/opd-questionnaire-releases/releases/download/stable-v1.25-code36/questionnaire-1.25.apk",
+    "byteSize": 6155542,
+    "sha256": "5a1ab6128334449312a21ec73d6074da264589a1bbd0ccb18c89f9d8a9205f6c",
     "signerCertificateSha256": "5fa46636a2fa544bc0ea7f4ae0b9319c72b525cefcb62ef2ee851cd67beb146c",
     "minimumAndroidApi": 24
   }
