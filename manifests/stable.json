@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "release": {
-    "releaseId": "027ac8cd-ca36-48c0-b814-0ba19bcb0c2c",
+    "releaseId": "3b9f6b0f-eba2-415a-9489-35dee594665f",
     "packageName": "hk.opd.questionnaire",
-    "versionName": "1.25",
-    "versionCode": 36,
-    "publishedAt": "2026-12-07T22:37:02.917Z",
-    "releaseNotes": "加入排隊易使用意見調查，病人、治療助理及物理治療師各 7 題。問卷可離線填寫及儲存，大字版以淺色介面顯示 1–5 分及 SVG 表情。\n職員可分開查看本平板已收集、待同步及網上總數。連線後手動同步，斷線重試會按匿名提交 ID 去重。支援授權 CSV 匯出。",
-    "apkUrl": "https://github.com/alvin19921008-arch/opd-questionnaire-releases/releases/download/stable-v1.25-code36/questionnaire-1.25.apk",
-    "byteSize": 6155542,
-    "sha256": "5a1ab6128334449312a21ec73d6074da264589a1bbd0ccb18c89f9d8a9205f6c",
+    "versionName": "1.26",
+    "versionCode": 37,
+    "publishedAt": "2026-12-08T02:15:17.145Z",
+    "releaseNotes": "「排隊易」意見調查移到首頁問卷列表底部，加入籌票 logo。標準版同大字版嘅「不適用」同 1–5 評分排喺同一行。",
+    "apkUrl": "https://github.com/alvin19921008-arch/opd-questionnaire-releases/releases/download/stable-v1.26-code37/questionnaire-1.26.apk",
+    "byteSize": 6157955,
+    "sha256": "636a9ec9e37bc3c57127033cbde98bd41a22198b449bc73aab3eee391f368b9c",
     "signerCertificateSha256": "5fa46636a2fa544bc0ea7f4ae0b9319c72b525cefcb62ef2ee851cd67beb146c",
     "minimumAndroidApi": 24
   }
