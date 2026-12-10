@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "release": {
-    "releaseId": "19c7cd2c-4a04-4821-b72e-3dc437a4d582",
+    "releaseId": "5ad90b47-92f2-4001-a167-e4877c77b8dd",
     "packageName": "hk.opd.questionnaire",
-    "versionName": "1.27",
-    "versionCode": 38,
-    "publishedAt": "2026-12-08T11:13:44.503Z",
-    "releaseNotes": "新問卷預設字體放大至 115%，可用 A+ 加至 130%。長答案用較闊、左對齊嘅選項，舊草稿保留原有字體比例。",
-    "apkUrl": "https://github.com/alvin19921008-arch/opd-questionnaire-releases/releases/download/stable-v1.27-code38/questionnaire-1.27.apk",
-    "byteSize": 6158353,
-    "sha256": "69245b5a1cb33f5cb869406b2a6379885345c7c6cf0b8dc2a705aa096ecf5b10",
+    "versionName": "1.28",
+    "versionCode": 39,
+    "publishedAt": "2026-12-10T14:19:26.986Z",
+    "releaseNotes": "修正 KSS 返回首頁嘅語言。KSS 繼續用英文，完成問卷或中途退出後，首頁會保留你原先揀選嘅語言。",
+    "apkUrl": "https://github.com/alvin19921008-arch/opd-questionnaire-releases/releases/download/stable-v1.28-code39/questionnaire-1.28.apk",
+    "byteSize": 6158629,
+    "sha256": "7f8b1dab5c42c681f0498aa0b2cfa9388e562b715b17147819872ca1fa9820f2",
     "signerCertificateSha256": "5fa46636a2fa544bc0ea7f4ae0b9319c72b525cefcb62ef2ee851cd67beb146c",
     "minimumAndroidApi": 24
   }
